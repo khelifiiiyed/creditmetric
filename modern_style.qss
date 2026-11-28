@@ -1,0 +1,187 @@
+* {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+    color: darkslategray;
+}
+
+QMainWindow, QDialog {
+    background-color: whitesmoke;
+}
+
+QWidget#centralwidget {
+    background-color: whitesmoke;
+}
+
+QGroupBox {
+    background-color: white;
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    margin-top: 14px;
+    padding: 12px 10px 10px 10px;
+    font-weight: 600;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 12px;
+    padding: 2px 8px;
+    background-color: lightslategray;
+    color: white;
+    border-radius: 6px;
+}
+
+QLabel {
+    background: transparent;
+    color: darkslategray;
+}
+
+QLabel[objectName^="label"] {
+    color: lightslategray;
+}
+
+QLabel#ctt, QLabel#it, QLabel#at, QLabel#frais, QLabel#mm, QLabel#TAEG {
+    font-weight: 700;
+    color: steelblue;
+    background-color: aliceblue;
+    border: 1px solid powderblue;
+    border-radius: 6px;
+    padding: 3px 8px;
+}
+
+QLineEdit, QComboBox, QSpinBox, QDateEdit {
+    background-color: white;
+    border: 1px solid lightsteelblue;
+    border-radius: 6px;
+    padding: 5px 8px;
+    selection-background-color: dodgerblue;
+    selection-color: white;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDateEdit:focus {
+    border: 1.5px solid dodgerblue;
+    background-color: honeydew; 
+}
+
+QLineEdit:disabled, QComboBox:disabled {
+    background-color: whitesmoke;
+    color: cadetblue;
+}
+
+QPushButton {
+    background-color: slategray;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: lightslategray;
+}
+
+QPushButton:pressed {
+    background-color: darkslategray;
+}
+
+QPushButton[variant="primary"] {
+    background-color: steelblue;
+}
+QPushButton[variant="primary"]:hover {
+    background-color: midnightblue;
+}
+
+QPushButton[variant="secondary"] {
+    background-color: teal;
+}
+QPushButton[variant="secondary"]:hover {
+    background-color: darkcyan;
+}
+
+QPushButton[variant="neutral"] {
+    background-color: gainsboro;
+    color: darkslategray;
+}
+
+QPushButton#bt5 {
+    background-color: darkorange;
+}
+QPushButton#bt5:hover {
+    background-color: orange;
+}
+
+QPushButton#bt6 {
+    background-color: crimson;
+}
+QPushButton#bt6:hover {
+    background-color: firebrick;
+}
+
+QTableWidget {
+    background-color: white;
+    alternate-background-color: whitesmoke;
+    gridline-color: whitesmoke;
+    border: 1px solid gainsboro;
+    border-radius: 8px;
+    selection-background-color: powderblue;
+    selection-color: black;
+}
+
+QHeaderView::section {
+    background-color: lightslategray;
+    color: white;
+    padding: 6px;
+    border: none;
+    font-weight: 600;
+}
+
+QScrollBar:vertical {
+    background: whitesmoke;
+    width: 12px;
+}
+QScrollBar::handle:vertical {
+    background: gainsboro;
+    border-radius: 6px;
+}
+QScrollBar::handle:vertical:hover {
+    background: cadetblue;
+}
+
+QGraphicsView {
+    background-color: white;
+    border: 1px solid gainsboro;
+    border-radius: 8px;
+}
+
+QCalendarWidget QWidget#qt_calendar_navigationbar {
+    background-color: steelblue;
+}
+
+QCalendarWidget QToolButton {
+    color: white;
+    background-color: steelblue;
+    border-radius: 4px;
+    padding: 4px;
+    font-weight: 600;
+}
+
+QCalendarWidget QToolButton:hover {
+    background-color: midnightblue;
+}
+
+QCalendarWidget QMenu {
+    background-color: white;
+    color: darkslategray;
+}
+
+QCalendarWidget QAbstractItemView:enabled {
+    background-color: white;
+    color: darkslategray;
+    selection-background-color: dodgerblue;
+    selection-color: white;
+}
+
+QCalendarWidget QAbstractItemView:disabled {
+    color: gainsboro;
+}
